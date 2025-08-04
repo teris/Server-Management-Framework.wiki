@@ -69,9 +69,9 @@ foreach ($vms as $vm) {
 
 ## 🔗 Nützliche Links
 
-- [GitHub Repository](https://github.com/your-repo)
-- [Issues](https://github.com/your-repo/issues)
-- [Releases](https://github.com/your-repo/releases)
+- [GitHub Repository](https://github.com/teris)
+- [Issues](https://github.com/teris/issues)
+- [Releases](https://github.com/teris/releases)
 
 ## 🤝 Beitragen
 
